@@ -1,0 +1,3 @@
+# Apache + PHP: answer /humans.txt with humans.php.
+RewriteEngine On
+RewriteRule ^humans\.txt$ humans.php [L]

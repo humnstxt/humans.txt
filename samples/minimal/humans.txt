@@ -1,0 +1,11 @@
+/* TEAM */
+
+	Developer: Alex Doe
+	Website: https://alex.example
+	From: Lisbon, Portugal
+
+/* SITE */
+
+	Last update: 2026/12/01
+	Language: English
+	Standards: HTML5, CSS3

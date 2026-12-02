@@ -1,0 +1,23 @@
+Hi! I'm Alex. I designed, built and wrote everything on this site myself,
+usually late at night, with too much coffee.
+
+/* TEAM */
+
+	Designer, developer and writer: Alex Doe
+	Website: https://alex.example
+	Contact: hello [at] alex.example
+	From: Lisbon, Portugal
+
+/* THANKS */
+
+	My partner, for the patience.
+	The fonts: Inter by Rasmus Andersson, JetBrains Mono by JetBrains.
+
+/* SITE */
+
+	Last update: 2026/12/01
+	Language: English
+	Doctype: HTML5
+	Components: Eleventy
+	Hosting: Netlify
+	Software: Neovim, Git

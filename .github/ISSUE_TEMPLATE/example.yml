@@ -1,0 +1,19 @@
+name: 🧩 Add or fix a framework example
+description: Ask for a framework or server that's missing, or report an example that doesn't work
+title: 'Example: '
+labels: ['example']
+body:
+  - type: input
+    id: framework
+    attributes:
+      label: Framework or server, with version
+      placeholder: Nuxt 3.12, Hugo 0.140, Shopify…
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What's missing or wrong
+      description: For a broken example, include the error or what "curl -i https://your-site/humans.txt" returns.
+    validations:
+      required: true

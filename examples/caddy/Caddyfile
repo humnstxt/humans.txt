@@ -1,0 +1,6 @@
+# Caddy: put the file at /var/www/example/humans.txt.
+# Caddy already serves .txt files as "text/plain; charset=utf-8", so nothing else is needed.
+example.com {
+    root * /var/www/example
+    file_server
+}

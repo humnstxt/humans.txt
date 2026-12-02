@@ -1,0 +1,29 @@
+/* TEAM */
+
+	Lead developer: Alex Doe
+	Website: https://alex.example
+	From: Lisbon, Portugal
+
+	Designer: Sam Rivera
+	Website: https://sam.example
+	From: Mexico City, Mexico
+
+	Copywriter: Priya Nair
+	Contact: priya [at] example.com
+	From: Bengaluru, India
+
+/* THANKS */
+
+	Photography: Jordan Lee
+	Website: https://jordan.example
+
+	Everyone who tested the beta and sent feedback.
+
+/* SITE */
+
+	Last update: 2026/12/01
+	Language: English / Español
+	Doctype: HTML5
+	Standards: HTML5, CSS3, WCAG 2.2 AA
+	Components: Astro, Tailwind CSS
+	Software: Visual Studio Code, Figma, Git

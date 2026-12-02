@@ -1,0 +1,34 @@
+Example Inc. is built by a team of designers, engineers and writers
+in Lisbon, Toronto and Singapore, with help from many others.
+
+Like what you see? We're hiring: https://example.com/careers
+
+/* TEAM */
+
+	Engineering: The Web Platform team
+	Contact: web [at] example.com
+	From: Lisbon, Portugal
+
+	Design: The Brand & Product Design team
+	From: Toronto, Canada
+
+	Content: The Editorial team
+	From: Singapore
+
+	Accessibility: The Inclusive Design guild
+	From: Everywhere
+
+/* THANKS */
+
+	Our users, for every bug report and idea.
+	The open-source projects we build on: https://example.com/open-source
+
+/* SITE */
+
+	Last update: 2026/12/01
+	Language: English / Português / Français
+	Doctype: HTML5
+	Standards: HTML5, CSS3, WCAG 2.2 AA
+	Components: Next.js, React, TypeScript
+	Software: Visual Studio Code, Figma, GitHub
+	Security contact: https://example.com/.well-known/security.txt

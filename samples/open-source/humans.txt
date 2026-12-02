@@ -1,0 +1,31 @@
+This project is made by volunteers, in their free time, all over the world.
+Want to help? Start here: https://example.com/contributing
+
+/* MAINTAINERS */
+
+	Creator and maintainer: Alex Doe
+	Website: https://alex.example
+	From: Lisbon, Portugal
+
+	Maintainer: Sam Rivera
+	Website: https://sam.example
+	From: Mexico City, Mexico
+
+/* CONTRIBUTORS */
+
+	Everyone who has contributed code, docs, translations, designs or bug reports:
+	https://example.com/contributors
+
+/* THANKS */
+
+	Our sponsors, who keep this project free: https://example.com/sponsors
+	Translators: Priya Nair (Hindi), Jordan Lee (Korean), Ana Costa (Portuguese)
+
+/* SITE */
+
+	Last update: 2026/12/01
+	Language: English
+	License: MIT
+	Source: https://example.com/source
+	Components: Vite, Vue
+	Software: Git, Visual Studio Code

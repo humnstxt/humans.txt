@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256" role="img" aria-label="humans.txt">
+  <title>humans.txt</title>
+  <!-- A humans.txt file: the people who built the site. Part of the AI Bots DB family. -->
+  <path d="M15 4h25l14 14v38a4 4 0 0 1-4 4H15a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4z" fill="#4f46e5"/>
+  <path d="M40 4v10a4 4 0 0 0 4 4h10z" fill="#a5b4fc"/>
+  <circle cx="26" cy="25" r="4.6" fill="#fff"/>
+  <path d="M17.5 40.5c0-5 3.8-8.6 8.5-8.6s8.5 3.6 8.5 8.6z" fill="#fff"/>
+  <circle cx="38.5" cy="27" r="3.6" fill="#fff" opacity=".7"/>
+  <path d="M32.6 40.5c.6-4.3 2.9-7 5.9-7 3.4 0 6.4 2.9 6.4 7z" fill="#fff" opacity=".7"/>
+  <rect x="18" y="46" width="28" height="4.5" rx="2.25" fill="#fff" opacity=".8"/>
+  <rect x="18" y="53" width="18" height="4" rx="2" fill="#fff" opacity=".6"/>
+</svg>

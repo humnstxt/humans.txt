@@ -1,0 +1,31 @@
+# GitHub Actions: keep humans.txt up to date with everyone who commits.
+# Save as .github/workflows/humans.yml, and humans-from-git.mjs as scripts/humans-from-git.mjs.
+name: Update humans.txt
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  humans:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0   # full history, so every contributor is found
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: node scripts/humans-from-git.mjs public/humans.txt
+      - name: Commit if it changed
+        run: |
+          if git diff --quiet; then echo "No changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/humans.txt
+          git commit -m "Update humans.txt [skip ci]"
+          git push
